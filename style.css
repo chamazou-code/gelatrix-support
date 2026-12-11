@@ -46,3 +46,11 @@ th { color: var(--sub); font-weight: 600; white-space: nowrap; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
 footer { max-width: 720px; margin: 0 auto; padding: 0 16px 48px; color: var(--sub); font-size: 0.85rem; }
 footer a { margin-right: 16px; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap th { white-space: normal; }
+.note { color: var(--sub); font-size: 0.88rem; }
+.card h3:first-child { margin-top: 0; }
+.card p { margin: 6px 0; }
+ul.articles { list-style: none; padding: 0; }
+ul.articles li { margin: 0 0 16px; }
+ul.articles a { font-weight: 600; }
